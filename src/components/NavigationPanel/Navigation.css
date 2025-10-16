@@ -1,0 +1,56 @@
+.wrapper-navigation {
+    background-color: rgba(14, 14, 14, 1);
+    padding: 39px 70px;
+    height: 100%;
+}
+.navigation {
+   font-weight: 400;
+   font-size: 5.5rem;
+   color: var(--yellow);
+   padding-bottom: 140px;
+}
+.section-navigation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+  }
+  
+button {
+    cursor: pointer;
+    font-family: "Oswald", sans-serif;
+    font-weight: 700;
+}
+.wrapper-button {
+    display: flex
+;
+    flex-direction: column;
+    align-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.home {
+    color:var(--white);
+    background: none;
+    border: none;
+    font-size: 2rem;
+    line-height: 100%;
+}
+.about {
+    padding-top: 50px;
+}
+.contacts {
+    color:var(--yellow);
+    background: none;
+    border: none;
+    font-size: 2rem;
+    line-height: 100%;
+}
+span {
+    color: var(--white);
+    font-size: 1.6rem;
+    padding-top: 35px;
+}

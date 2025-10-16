@@ -1,0 +1,13 @@
+header {
+    padding-top: 25px;
+    padding-right: 20px;
+}
+.wrapperTime{
+    padding: 10px;
+    border-radius: 10px;
+    margin-left: 88%;
+    border:1px solid var(--yellow);
+}
+.time {
+    font-size: 1.7rem;
+}

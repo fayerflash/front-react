@@ -1,0 +1,68 @@
+.WrapperContacts {
+    padding: 50px;
+    padding-left: 33%;
+    padding-right: 9%;
+}
+.myContacts {
+    color: var(--white);
+    font-size: 4.5rem;
+    text-align: center;
+}
+.question {
+    font-size: 2rem;
+    text-align: center;
+    color: var(--white);
+}
+input::-webkit-input-placeholder { color: var(--white); }
+input::-moz-placeholder { color: var(--white); }
+input:-ms-input-placeholder { color: var(--white); }
+textarea::placeholder {
+    color: var(--white);
+  }
+input, textarea {
+    background: none;
+    border: 1px solid var(--yellow);
+    color: var(--white);
+    padding: 16px;
+    border-radius: 10px;
+}
+form {
+    display: grid
+    ;
+        grid-template-areas:
+            'a b'
+            'c c'
+            'd d';
+        gap: 30px;
+}
+.application {
+    padding-bottom: 20px;
+}
+#name {
+    grid-area: a;
+}
+#email {
+    grid-area: b;
+}
+#subject {
+    grid-area: c;
+}
+textarea {
+    grid-area: d;
+    padding-bottom: 40px;
+    resize: none;
+}
+.wrapperForms {
+    padding-top: 50px;
+}
+.submit {
+    background-color: var(--yellow);
+    color: var(--black);
+    display: flex
+;
+    justify-content: center;
+    margin: 0px 84%;
+    padding: 18px 78px;
+    border: none;
+    border-radius: 15px;
+}

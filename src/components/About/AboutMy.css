@@ -1,0 +1,50 @@
+.aboutes {
+    color: var(--white);
+    font-size: 4.5rem;
+    text-align: center;
+}
+.wrapperAboutMy {
+
+    padding: 50px;
+    padding-left: 33%;
+    padding-right: 9%;
+}
+.qualities {
+    font-size: 2rem;
+    text-align: center;
+    color: var(--white);
+}
+.shama {
+    border-radius: 30px;
+}
+.myName {
+    color: var(--yellow);
+    font-size: 3rem;
+}
+.myJob {
+    color: var(--white);
+    font-size: 2.6rem;
+}
+.bio {
+    color: var(--white);
+    font-size: 2rem;
+}
+.wrapperBio {
+    display: flex
+;
+height: 437px;
+    gap: 40px;
+    flex-wrap:nowrap;
+    flex-direction: row;
+    padding-top: 50px;
+    padding-bottom: 30px;
+}
+ul {
+    list-style-type: none;
+}
+.mystack {
+    display: flex
+;
+    justify-content: space-between;
+    padding-top: 20px;
+}
